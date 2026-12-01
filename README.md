@@ -1,4 +1,4 @@
 # mfua-letunov
 ---
 ### Домашнее задание
-(Первое)[mfua-letunov/Книга1.xlsx]
+- [№1](/DZ1.xlsx)
