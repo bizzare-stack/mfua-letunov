@@ -36,7 +36,6 @@ $$f(x, y, z) = (x \downarrow y)' \oplus (y \mid z) \oplus xyz$$
 $$x \lor (y \lor z) = (x \lor y) \oplus (x \lor z)$$
 
 **Решение:**
-Проверим по таблице истинности:
 
 | $x$ | $y$ | $z$ | $y \lor z$ | Левая часть: $x \lor (y \lor z)$ | $x \lor y$ | $x \lor z$ | Правая часть: $(x \lor y) \oplus (x \lor z)$ |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
